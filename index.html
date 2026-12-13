@@ -26,9 +26,60 @@ section{padding:42px 0}.section-head{display:flex;align-items:end;justify-conten
 @keyframes loaderProgress{0%{transform:translateX(-120%)}100%{transform:translateX(390%)}}
 @media(prefers-reduced-motion:reduce){.loader-logo,.loader-progress{animation:none}#nojusy-loader{transition:none}}
 
+
+/* ===== NOJUSY COMPLETE SITE REVAMP ===== */
+:root{--bg:#070510;--purple:#a855f7;--lav:#e9d5ff;--cyan:#67e8f9;--text:#fbf8ff;--muted:#b7a9ca;--panel:#120d20;--line:#ffffff18}
+html{scroll-behavior:smooth;scroll-padding-top:105px}
+body{background:radial-gradient(ellipse at 12% 4%,#55208a55 0,transparent 28%),radial-gradient(ellipse at 90% 30%,#31205e44 0,transparent 32%),linear-gradient(180deg,#080511,#0b0714 55%,#070510);overflow-x:hidden}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;opacity:.22;background-image:radial-gradient(#d8b4fe 1px,transparent 1px);background-size:42px 42px;mask-image:linear-gradient(to bottom,black,transparent 78%)}
+.wrap{width:min(1180px,calc(100% - 44px))}
+header{background:#090612d9;border-bottom:1px solid #c084fc30;box-shadow:0 12px 45px #0005}
+.nav{min-height:82px}.brand{font-size:15px;letter-spacing:1.6px}.brand img{width:48px;height:48px;border-radius:15px;transition:transform .35s,box-shadow .35s}.brand:hover img{transform:rotate(-8deg) scale(1.07);box-shadow:0 0 32px #c084fc99}
+.links{gap:7px;align-items:center;flex-wrap:wrap;justify-content:flex-end}.links a{padding:9px 11px;border-radius:10px;transition:.2s}.links a:hover,.links a.active{background:#a855f728;color:#fff;box-shadow:inset 0 0 0 1px #c084fc30}
+.hero{min-height:650px;padding:105px 0 90px;gap:65px;position:relative}
+.hero:after{content:"";position:absolute;left:-9vw;bottom:15px;width:180px;height:180px;border-radius:50%;background:#7e22ce25;filter:blur(65px);pointer-events:none}
+.eyebrow{display:inline-flex;align-items:center;gap:9px;padding:8px 12px;border:1px solid #c084fc44;background:#a855f716;border-radius:99px;color:#e9d5ff;letter-spacing:2px}
+.hero .eyebrow:before{content:"";width:7px;height:7px;background:#4ade80;border-radius:50%;box-shadow:0 0 12px #4ade80}
+h1{font-size:clamp(54px,8.7vw,100px);letter-spacing:-6px;line-height:.92;margin:24px 0 20px}
+h1 span{background:linear-gradient(100deg,#f5d0fe,#c084fc 45%,#818cf8 85%);-webkit-background-clip:text;background-clip:text;color:transparent;text-shadow:none}
+.intro{font-size:18px;max-width:590px}
+.button{border:1px solid #e9d5ff35;position:relative;overflow:hidden}.button:after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 25%,#ffffff35 50%,transparent 75%);transform:translateX(-130%);transition:transform .65s}.button:hover:after{transform:translateX(130%)}
+.button:hover{box-shadow:0 12px 38px #9333ea77}.button.ghost{border:1px solid #c084fc55;background:#ffffff08}
+.hero-art:before{width:100%;background:#9333ea44;filter:blur(75px);animation:heroPulse 4s ease-in-out infinite}
+.hero-logo{width:min(360px,75vw);border-radius:54px;box-shadow:0 0 0 12px #a855f710,0 0 60px #9333ea88,0 35px 100px #000b;animation:heroFloat 6s ease-in-out infinite;transform:rotate(3deg)}
+section{padding:65px 0;position:relative}
+section:not(.hero):before{content:"";display:block;width:70px;height:3px;margin:0 0 25px;background:linear-gradient(90deg,#c084fc,transparent);border-radius:9px}
+.section-head{margin-bottom:26px}.section-title{font-size:clamp(30px,4.6vw,46px);letter-spacing:-1.7px}.section-title span{background:linear-gradient(90deg,#e9d5ff,#a855f7);-webkit-background-clip:text;background-clip:text;color:transparent}
+.subline{font-size:15px}
+.card{background:linear-gradient(145deg,#211633ed,#100b1df2);border:1px solid #c084fc2b;border-radius:25px;padding:27px;box-shadow:0 18px 60px #0005;backdrop-filter:blur(12px);transition:transform .28s,border-color .28s,box-shadow .28s}
+.card:hover{transform:translateY(-5px);border-color:#c084fc70;box-shadow:0 25px 65px #0007,0 0 30px #9333ea18}
+.video-layout{gap:34px;padding:28px}.video-frame{border-radius:22px;border-color:#c084fc77;box-shadow:0 0 45px #9333ea35}
+.video-info h3{font-size:clamp(27px,4vw,43px);letter-spacing:-1.2px}.video-info p{font-size:16px}
+.grid{gap:19px}.game-card{min-height:190px;position:relative;overflow:hidden}.game-card:after{content:"";position:absolute;width:120px;height:120px;right:-40px;bottom:-50px;border-radius:50%;background:#9333ea22;filter:blur(18px);pointer-events:none}
+.game-icon{font-size:33px;filter:drop-shadow(0 0 12px #a855f777)}
+.about-card{gap:30px}.pill{border-color:#c084fc45;background:#a855f71b;color:#f1ddff;padding:8px 13px}
+.timeline{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}.timeline .card{padding:21px}.date{color:#67e8f9}
+details summary.button{display:inline-flex;user-select:none}details[open] summary.button{border-radius:12px 12px 6px 6px}
+details .card{animation:riseIn .35s ease both}
+.settings-card{background:linear-gradient(145deg,#1d1430,#0e0a18);border-color:#a855f755}
+.settings-card textarea{background:#080610;border-color:#8b5cf688;border-radius:15px;line-height:1.7}
+.settings-actions button{background:linear-gradient(120deg,#a855f7,#6d28d9);box-shadow:0 8px 25px #6d28d955;transition:.2s}
+.settings-actions button:hover{transform:translateY(-2px);filter:brightness(1.12)}
+footer{border-top:1px solid #c084fc30;background:#0a0712;padding:35px 0 45px;letter-spacing:1px}
+#scroll-progress{position:fixed;top:0;left:0;height:3px;width:0;z-index:100001;background:linear-gradient(90deg,#a855f7,#67e8f9);box-shadow:0 0 12px #a855f7;pointer-events:none}
+.reveal-ready section:not(.hero){opacity:0;transform:translateY(22px);transition:opacity .7s ease,transform .7s ease}
+.reveal-ready section.is-visible{opacity:1;transform:translateY(0)}
+@keyframes heroFloat{0%,100%{transform:translateY(0) rotate(3deg)}50%{transform:translateY(-13px) rotate(1deg)}}
+@keyframes heroPulse{0%,100%{opacity:.55;transform:scale(.92)}50%{opacity:1;transform:scale(1.08)}}
+@keyframes riseIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:900px){.timeline{grid-template-columns:repeat(2,minmax(0,1fr))}.nav{gap:12px}.links{gap:3px}.links a{font-size:11px;padding:8px}}
+@media(max-width:760px){.wrap{width:min(100% - 30px,600px)}.nav{padding:12px 0}.links{gap:5px}.links a{font-size:10px;padding:7px 8px}.hero{padding:58px 0 50px;min-height:auto;gap:30px}h1{font-size:clamp(48px,13vw,76px);letter-spacing:-4px}.intro{font-size:16px}.hero-logo{width:min(230px,60vw);border-radius:35px}section{padding:45px 0}.card{padding:20px}.video-layout{padding:17px}.timeline{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal-ready section:not(.hero){opacity:1;transform:none}}
+
 </style>
 </head>
 <body>
+<div id="scroll-progress" aria-hidden="true"></div>
 
 <div id="nojusy-loader" role="status" aria-label="Loading NOJUSY website">
   <div class="loader-inner">
@@ -64,6 +115,28 @@ section{padding:42px 0}.section-head{display:flex;align-items:end;justify-conten
   if (document.readyState === 'complete') hideLoader();
   else window.addEventListener('load', hideLoader, {once:true});
   window.setTimeout(hideLoader, 4500);
+})();
+</script>
+
+
+<script>
+(() => {
+  document.body.classList.add('reveal-ready');
+  const sections=[...document.querySelectorAll('main section')];
+  if('IntersectionObserver' in window){
+    const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{
+      if(entry.isIntersecting){entry.target.classList.add('is-visible');observer.unobserve(entry.target);}
+    }),{threshold:.08});
+    sections.forEach(section=>observer.observe(section));
+  } else sections.forEach(section=>section.classList.add('is-visible'));
+  const progress=document.getElementById('scroll-progress');
+  const update=()=>{const max=document.documentElement.scrollHeight-window.innerHeight;progress.style.width=(max>0?window.scrollY/max*100:0)+'%';};
+  window.addEventListener('scroll',update,{passive:true});update();
+  const links=[...document.querySelectorAll('.links a[href^="#"]')];
+  const navObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
+    if(entry.isIntersecting)links.forEach(link=>link.classList.toggle('active',link.getAttribute('href')==='#'+entry.target.id));
+  }),{rootMargin:'-25% 0px -65% 0px'});
+  sections.forEach(section=>navObserver.observe(section));
 })();
 </script>
 
